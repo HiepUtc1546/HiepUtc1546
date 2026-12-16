@@ -1,16 +1,15 @@
-## Hi there 👋
+# Xin chào, mình là Chu Quang Hiệp 👋
 
-<!--
-**HiepUtc1546/HiepUtc1546** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sinh viên năm nhất lớp CNTT3 – Khoa Công nghệ Thông tin, Trường Đại học Giao thông Vận tải (UTC).
 
-Here are some ideas to get you started:
+## 🎯 Mục tiêu nghề nghiệp
+- **Ngắn hạn:** Nắm vững nền tảng Cấu trúc dữ liệu & Giải thuật, Lập trình hướng đối tượng và xây dựng các dự án Web Backend thực tế.
+- **Dài hạn:** Trở thành kỹ sư phát triển phần mềm Backend (Backend Software Engineer) chuyên sâu về kiến trúc hệ thống phân tán và điện toán đám mây.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Kỹ năng đang học & rèn luyện
+- **Ngôn ngữ lập trình:** C, C++, Java (cơ bản), SQL
+- **Công cụ & Môi trường:** Git, GitHub, Linux (Ubuntu), VS Code
+- **Ngoại ngữ:** Tiếng Anh đọc hiểu tài liệu kỹ thuật
+
+## 📫 Liên hệ
+- Email: chuquanghiep8a2k8@gmail.com
